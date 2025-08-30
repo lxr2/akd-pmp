@@ -1,0 +1,4 @@
+,train,val,test
+KICH,96,12,13
+KIRC,417,51,51
+KIRP,241,27,29
