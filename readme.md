@@ -1,4 +1,4 @@
-# CMIL: Continual Learning for Multiple Instance Learning in WSI
+# Advancing Multiple Instance Learning with Continual Learning for Whole Slide Imaging
 
 [![arXiv](https://img.shields.io/badge/arXiv-2505.10649-b31b1b.svg)](https://arxiv.org/abs/2505.10649)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/release/python-380/)
